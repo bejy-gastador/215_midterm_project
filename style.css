@@ -402,7 +402,7 @@ header h2 {
   z-index: 4;
 }
 .intro {
-  background-image: url(/office.jpg);
+  background-image: url(office.jpg);
   /* background: #edf6ff; */
   /* background: -moz-linear-gradient(top, #ffffff 0%, #edf6ff 100%); */
   /* background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #ffffff), color-stop(100%, #edf6ff)); */
